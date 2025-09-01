@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="=UTF-8">
+    <title>Anonymous Chat</title>
+    <link rel="stylesheet"href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+    <div id=""login-screen">
+      <h2>Join Chat</h2>
+      <input id="username" placeholder="Enter nickname">
+      <input id="room" placeholder="Room name (or paste invite)">
+      <button oneclick="JoinChat()">Join</button>
+    </div>
+
+    <div id="chat-screen" class="hidden">
+        <header>
+            <h3 id="room-name"></h3>
+            <button onclick="toggleTheme()">🌙/☀️</button>
+        </header>
+        <div id="message"></div>
+        <div class="chat-input">
+            <input id="msg" placeholder="Type a message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js')  }}"></script>
+</body>
+</html>

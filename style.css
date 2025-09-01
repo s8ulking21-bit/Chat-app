@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+:root {
+    --bg: #fff;
+    --text: #000;
+}
+
+body.dark {
+    --bg: #111;
+    --text: #eee;
+}
+
+#login-screen, #chat-screen {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--bg);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 2);
+}
+
+.hidden { display: none;  }
+
+#messages {
+    height: 300px;
+    overflow-y: auto;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(0,0,0,0.05);
+}
+
+.message {
+    margin: 8px 0;
+    padding: 6px 10px;
+    border: 8px;
+    background: rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.message span.reaction {
+    position: absolute;
+    right: 10px;
+    bottom: -5px;
+    font-size: 14px;
+}
